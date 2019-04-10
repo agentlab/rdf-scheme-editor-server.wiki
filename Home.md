@@ -30,11 +30,13 @@ Welcome to the rdf-scheme-editor-server wiki!
 
 # Лаб 5 Взаимодействие React компонентов. Хуки, состояния, контексты. Композиция React компонентов.
 
-Разработать получение данных с сервера для компонента из components/ContextInRepository.stories.js
+1. Изучить документацию на React Hooks API
+* https://reactjs.org/docs/hooks-intro.html
+* https://reactjs.org/docs/hooks-overview.html
 
-https://reactjs.org/docs/hooks-intro.html
+2. Изучить пример Repositories.stories.js
 
-https://reactjs.org/docs/hooks-overview.html
+3. Разработать получение данных с сервера для компонента из components/ContextInRepository.stories.js
 
 # Лаб 6 Тестирование взаимодействующих React компонентов
 
