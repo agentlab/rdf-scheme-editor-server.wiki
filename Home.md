@@ -36,7 +36,9 @@ Welcome to the rdf-scheme-editor-server wiki!
 
 2. Изучить пример Repositories.stories.js
 
-3. Разработать получение данных с сервера для компонента из components/ContextInRepository.stories.js
+3. Разработать получение данных с сервера agentlab.ru для компонента из components/ContextInRepository.stories.js
+* пример того, как должна выглядеть форма https://agentlab.ru/rdf4j-workbench/repositories/reqs/contexts
+* API сервера по получению списка контекстов http://docs.rdf4j.org/rest-api/#_context_list
 
 # Лаб 6 Тестирование взаимодействующих React компонентов
 
