@@ -28,9 +28,13 @@ Welcome to the rdf-scheme-editor-server wiki!
 
 Компонент React работает с сервером
 
-# Лаб 5 Взаимодействие React компонентов
+# Лаб 5 Взаимодействие React компонентов. Хуки, состояния, контексты. Композиция React компонентов.
 
-Хуки, состояния, контексты. Композиция React компонентов.
+Разработать получение данных с сервера для компонента ContextInRepository.stories.js
+
+https://reactjs.org/docs/hooks-intro.html
+
+https://reactjs.org/docs/hooks-overview.html
 
 # Лаб 6 Тестирование взаимодействующих React компонентов
 
