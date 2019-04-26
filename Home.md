@@ -35,6 +35,11 @@
 
 # 6. Приложение из плагинов. Динамическая модульность OSGi
 
+Пройти базовые обучающие туториалы по работе с модулями OSGi
+
+* [OSGi Modularity - Tutorial](http://www.vogella.com/tutorials/OSGi/article.html)
+* [OSGi Services - Tutorial](http://www.vogella.com/tutorials/OSGiServices/article.html)
+
 # 7. Тестирование взаимодействующих компонентов
 
 # 8. Тестирование динамических модулей и системное тестирование
