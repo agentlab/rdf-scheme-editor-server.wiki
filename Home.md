@@ -36,13 +36,14 @@
 # 6. Приложение из плагинов. Динамическая модульность OSGi
 
 1. Установка
-  1. Скачать Apache Karaf и запустить его в отдельном окне консоли.
-  1. Склонировать репозиторий [agentlab/karaf-rest-example](https://github.com/agentlab/karaf-rest-example)
-  1. Открыть отдельную консоль (или открыть Eclipse), собрать в консоли (или Eclipse) склоненный репозиторий с помощью Maven и в консоли запущенного Karaf задеплоить собранные артефакты в соответствии с инструкцией [agentlab/karaf-rest-example/README.md](https://github.com/agentlab/karaf-rest-example/blob/master/README.md)
-  1. Проверить, что по ссылке http://localhost:8181 выдается справка о создании веб-сервиса, а по ссылке http://localhost:8181/booking веб-сервис возвращает пустой список.
-  1. Настроить Karaf на мониторинг локального Maven-репозитория с помощью команды bundle:watch *
+   1. Скачать Apache Karaf и запустить его в отдельном окне консоли.
+   1. Склонировать репозиторий [agentlab/karaf-rest-example](https://github.com/agentlab/karaf-rest-example)
+   1. Открыть отдельную консоль (или открыть Eclipse), собрать в консоли (или Eclipse) склоненный репозиторий с помощью Maven и в консоли запущенного Karaf задеплоить собранные артефакты в соответствии с инструкцией [agentlab/karaf-rest-example/README.md](https://github.com/agentlab/karaf-rest-example/blob/master/README.md)
+   1. Проверить, что по ссылке http://localhost:8181 выдается справка о создании веб-сервиса, а по ссылке http://localhost:8181/booking веб-сервис возвращает пустой список.
+   1. Настроить Karaf на мониторинг локального Maven-репозитория с помощью команды bundle:watch *
 1. Исследовать работу веб-сервиса в Karaf
-  1. Добавить в компонент метод-активатор, который добавляет тестовые данные в bookings [Документация на аннотации компонентов OSGi](http://felix.apache.org/documentation/subprojects/apache-felix-maven-scr-plugin/scr-annotations.html#activate-deactivate-and-modified)
+   1. Добавить в компонент метод-активатор, который выводит отладочную строку в консоль (System.out.println) и добавляет тестовые данные в bookings [Документация на аннотации компонентов OSGi](http://felix.apache.org/documentation/subprojects/apache-felix-maven-scr-plugin/scr-annotations.html#activate-deactivate-and-modified)
+   1. Пересобрать проект Maven и проверить, что Karaf сделал редеплой
 
 # 7. Тестирование взаимодействующих компонентов
 
